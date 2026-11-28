@@ -355,7 +355,7 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
 /* ─── Hero Portrait (hidden on desktop) ─── */
 .section-hero-portrait { display: none; }
 
-/* ─── About (mirrors Hero) ─── */
+/* ─── About (desktop: mirrors Hero) ─── */
 .section-about {
   position: relative;
   min-height: 100vh;
@@ -436,6 +436,9 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   pointer-events: none;
   z-index: 0;
 }
+
+/* About portrait (mobile/tablet) reuses hero-portrait styles */
+.section-about-portrait { display: none; }
 
 /* ─── Projects ─── */
 .section-projects {
@@ -606,6 +609,16 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
     flex-direction: column;
     justify-content: center;
   }
+  .section-about { display: none; }
+  .section-about-portrait {
+    display: block;
+    position: relative;
+    min-height: 100vh;
+    padding: 120px 24px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
   .hero-portrait-main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
   .overline-wrapper {
     display: flex;
@@ -656,16 +669,6 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .chip-socials-wrapper { display: none; }
   .nav-menu-button { display: block; pointer-events: auto; }
 
-  .section-about {
-    min-height: auto;
-    padding: 80px 16px 48px;
-  }
-  .about-text-content { padding: 36px 24px 28px; }
-  .text-about-hero { font-size: 36px; }
-  .text-about-description { font-size: 16px; }
-  .about-skills { gap: 6px; }
-  .skill-tag { font-size: 12px; padding: 5px 12px; }
-
   .section-projects { padding: 48px 16px 64px; }
   .container-projects { gap: 36px; }
   .text-projectcard-title { font-size: 20px; }
@@ -688,11 +691,7 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .nav-pill { padding: 3px; }
   .text-hero.portrait { font-size: 36px; }
   .section-hero-portrait { padding: 100px 16px 64px; }
-  .section-about { padding: 60px 12px 36px; }
-  .about-text-content { padding: 28px 16px 20px; }
-  .text-about-hero { font-size: 28px; }
-  .text-about-description { font-size: 14px; }
-  .skill-tag { font-size: 11px; padding: 4px 10px; }
+  .section-about-portrait { padding: 100px 16px 64px; }
   .section-projects { padding: 36px 12px 48px; }
   .container-projects { gap: 24px; }
   .projectcard-top { padding: 16px 16px 12px; }
