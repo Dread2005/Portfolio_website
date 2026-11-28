@@ -355,6 +355,66 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
 /* ─── Hero Portrait (hidden on desktop) ─── */
 .section-hero-portrait { display: none; }
 
+/* ─── About ─── */
+.section-about {
+  position: relative;
+  padding: 64px 48px 32px;
+}
+.container-about {
+  max-width: 1028px;
+  margin: 0 auto;
+}
+.about-card-outline {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.about-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+}
+.about-card-content {
+  padding: 40px 48px;
+}
+.about-card-top {
+  margin-bottom: 24px;
+}
+.text-aboutcard-title {
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+.text-aboutcard-description {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+.about-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+.skill-tag {
+  display: inline-block;
+  padding: 6px 14px;
+  background: var(--accent-purple-glow);
+  border: 1px solid var(--accent-purple-dim);
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent-purple);
+}
+.about-card-colour {
+  height: 6px;
+  background: linear-gradient(90deg, #c9a0ff, #9b59b6);
+}
+
 /* ─── Projects ─── */
 .section-projects {
   position: relative;
@@ -500,6 +560,9 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .section-nav { padding: 16px 24px; }
   .text-hero { font-size: 64px; }
   .window-content { padding: 48px 36px 36px; }
+  .section-about { padding: 48px 24px 16px; }
+  .about-card-content { padding: 32px 32px; }
+  .text-aboutcard-title { font-size: 24px; }
   .section-projects { padding: 48px 24px 64px; }
   .container-projects { gap: 36px; }
   .projectcard-top { padding: 24px 24px 20px; }
@@ -570,6 +633,13 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .chip-socials-wrapper { display: none; }
   .nav-menu-button { display: block; pointer-events: auto; }
 
+  .section-about { padding: 48px 16px 16px; }
+  .about-card-content { padding: 24px 20px; }
+  .text-aboutcard-title { font-size: 22px; }
+  .text-aboutcard-description { font-size: 14px; }
+  .about-skills { gap: 6px; }
+  .skill-tag { font-size: 12px; padding: 5px 12px; }
+
   .section-projects { padding: 48px 16px 64px; }
   .container-projects { gap: 36px; }
   .text-projectcard-title { font-size: 20px; }
@@ -592,6 +662,11 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .nav-pill { padding: 3px; }
   .text-hero.portrait { font-size: 36px; }
   .section-hero-portrait { padding: 100px 16px 64px; }
+  .section-about { padding: 36px 12px 8px; }
+  .about-card-content { padding: 20px 16px; }
+  .text-aboutcard-title { font-size: 20px; }
+  .text-aboutcard-description { font-size: 13px; }
+  .skill-tag { font-size: 11px; padding: 4px 10px; }
   .section-projects { padding: 36px 12px 48px; }
   .container-projects { gap: 24px; }
   .projectcard-top { padding: 16px 16px 12px; }
