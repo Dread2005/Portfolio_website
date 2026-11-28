@@ -388,7 +388,15 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   pointer-events: none;
   z-index: 2;
 }
-.about-text-content { position: relative; z-index: 1; }
+.about-text-content {
+  position: relative;
+  z-index: 1;
+  padding: 64px 64px 48px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 .text-about-hero {
   font-size: 64px;
   font-weight: 500;
@@ -575,6 +583,7 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .text-hero { font-size: 64px; }
   .text-about-hero { font-size: 48px; }
   .window-content { padding: 48px 36px 36px; }
+  .about-text-content { padding: 48px 36px 36px; }
   .section-about { padding: 80px 24px 48px; }
   .text-about-description { font-size: 18px; }
   .section-projects { padding: 48px 24px 64px; }
@@ -651,6 +660,7 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
     min-height: auto;
     padding: 80px 16px 48px;
   }
+  .about-text-content { padding: 36px 24px 28px; }
   .text-about-hero { font-size: 36px; }
   .text-about-description { font-size: 16px; }
   .about-skills { gap: 6px; }
@@ -679,6 +689,7 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .text-hero.portrait { font-size: 36px; }
   .section-hero-portrait { padding: 100px 16px 64px; }
   .section-about { padding: 60px 12px 36px; }
+  .about-text-content { padding: 28px 16px 20px; }
   .text-about-hero { font-size: 28px; }
   .text-about-description { font-size: 14px; }
   .skill-tag { font-size: 11px; padding: 4px 10px; }
