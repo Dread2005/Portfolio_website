@@ -355,42 +355,52 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
 /* ─── Hero Portrait (hidden on desktop) ─── */
 .section-hero-portrait { display: none; }
 
-/* ─── About ─── */
+/* ─── About (mirrors Hero) ─── */
 .section-about {
   position: relative;
-  padding: 64px 48px 32px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 48px 64px;
 }
-.container-about {
+.about-fade {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.2;
+  animation: bounce 2s infinite;
+}
+
+.container-about-image {
+  position: relative;
+  width: 100%;
   max-width: 1028px;
-  margin: 0 auto;
+  z-index: 1;
 }
-.about-card-outline {
-  position: relative;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
+.about-inner {
+  position: absolute;
+  top: -1px; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-purple), transparent);
+  opacity: 0.3;
+  pointer-events: none;
+  z-index: 2;
 }
-.about-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  position: relative;
-}
-.about-card-content {
-  padding: 40px 48px;
-}
-.about-card-top {
-  margin-bottom: 24px;
-}
-.text-aboutcard-title {
-  font-size: 28px;
+.about-text-content { position: relative; z-index: 1; }
+.text-about-hero {
+  font-size: 64px;
   font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
   color: var(--text-primary);
+  margin-bottom: 32px;
 }
-.text-aboutcard-description {
-  font-size: 16px;
+.text-about-description {
+  font-size: 20px;
   font-weight: 400;
-  color: var(--text-secondary);
+  color: var(--text-tertiary);
   line-height: 1.7;
   margin-bottom: 16px;
 }
@@ -410,9 +420,13 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   font-weight: 500;
   color: var(--accent-purple);
 }
-.about-card-colour {
-  height: 6px;
-  background: linear-gradient(90deg, #c9a0ff, #9b59b6);
+.about-bg-gradient {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 40%;
+  background: linear-gradient(to top, var(--bg-primary), transparent);
+  pointer-events: none;
+  z-index: 0;
 }
 
 /* ─── Projects ─── */
@@ -559,10 +573,10 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
 @media (max-width: 991px) {
   .section-nav { padding: 16px 24px; }
   .text-hero { font-size: 64px; }
+  .text-about-hero { font-size: 48px; }
   .window-content { padding: 48px 36px 36px; }
-  .section-about { padding: 48px 24px 16px; }
-  .about-card-content { padding: 32px 32px; }
-  .text-aboutcard-title { font-size: 24px; }
+  .section-about { padding: 80px 24px 48px; }
+  .text-about-description { font-size: 18px; }
   .section-projects { padding: 48px 24px 64px; }
   .container-projects { gap: 36px; }
   .projectcard-top { padding: 24px 24px 20px; }
@@ -633,10 +647,12 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .chip-socials-wrapper { display: none; }
   .nav-menu-button { display: block; pointer-events: auto; }
 
-  .section-about { padding: 48px 16px 16px; }
-  .about-card-content { padding: 24px 20px; }
-  .text-aboutcard-title { font-size: 22px; }
-  .text-aboutcard-description { font-size: 14px; }
+  .section-about {
+    min-height: auto;
+    padding: 80px 16px 48px;
+  }
+  .text-about-hero { font-size: 36px; }
+  .text-about-description { font-size: 16px; }
   .about-skills { gap: 6px; }
   .skill-tag { font-size: 12px; padding: 5px 12px; }
 
@@ -662,10 +678,9 @@ button { background: none; border: none; cursor: pointer; color: inherit; font: 
   .nav-pill { padding: 3px; }
   .text-hero.portrait { font-size: 36px; }
   .section-hero-portrait { padding: 100px 16px 64px; }
-  .section-about { padding: 36px 12px 8px; }
-  .about-card-content { padding: 20px 16px; }
-  .text-aboutcard-title { font-size: 20px; }
-  .text-aboutcard-description { font-size: 13px; }
+  .section-about { padding: 60px 12px 36px; }
+  .text-about-hero { font-size: 28px; }
+  .text-about-description { font-size: 14px; }
   .skill-tag { font-size: 11px; padding: 4px 10px; }
   .section-projects { padding: 36px 12px 48px; }
   .container-projects { gap: 24px; }
